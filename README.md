@@ -1,3 +1,6 @@
+# Background
+See this paper: [link](https://rikiyat.github.io/blog/weight-space-programming)
+
 # Weight-space experiments
 
 ## Structure 
