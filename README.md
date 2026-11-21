@@ -1,5 +1,5 @@
 # Background
-See this paper: [link](https://rikiyat.github.io/blog/weight-space-programming)
+This project was partly inspired by this [paper](https://rikiyat.github.io/blog/weight-space-programming) with [code](https://github.com/RikiyaT/lm_understand-logs/tree/main).
 
 # Weight-space experiments
 
