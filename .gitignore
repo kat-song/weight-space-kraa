@@ -10,3 +10,4 @@ data/gpt2/
 chess/models/
 .DS_Store
 .claude/worktrees/
+outputs/test/

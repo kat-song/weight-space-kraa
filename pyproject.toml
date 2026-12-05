@@ -3,6 +3,7 @@ name = "weight-space-experiments"
 version = "0.1.0"
 requires-python = ">=3.14"
 dependencies = [
+    "dotenv>=0.9.9",
     "ipykernel>=7.4.0",
     "networkx>=3.7",
     "numpy>=2.5.5",
