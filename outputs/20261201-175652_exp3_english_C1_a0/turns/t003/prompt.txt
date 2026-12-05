@@ -1,0 +1,73 @@
+OUTPUT of run 2 of at most 12:
+```
+head B=Q.T@K (query input dir u, key input dir v), A=Wo@V
+L0H0 B: s0 2.510 s1/s0 0.357 cos(u,v) 0.123 pr 18.59 | A: norm 12.904 exp 5.032 ratio 2.564 sA0 10.252 sA1 5.603 prA 7.40 | QKsv [0.656 0.419 0.369]
+L0H1 B: s0 1.097 s1/s0 0.697 cos(u,v) 0.383 pr 33.09 | A: norm 10.148 exp 4.053 ratio 2.504 sA0 7.662 sA1 5.172 prA 7.85 | QKsv [0.64  0.365 0.222]
+L0H2 B: s0 59.879 s1/s0 0.957 cos(u,v) 0.056 pr 22.10 | A: norm 13.223 exp 8.653 ratio 1.528 sA0 4.001 sA1 3.853 prA 25.91 | QKsv [58.252 56.496 52.105]
+L0H3 B: s0 6.568 s1/s0 0.912 cos(u,v) 0.521 pr 17.33 | A: norm 7.308 exp 3.416 ratio 2.140 sA0 4.305 sA1 4.046 prA 11.80 | QKsv [4.542 2.945 1.953]
+L0H4 B: s0 6.022 s1/s0 0.339 cos(u,v) 0.472 pr 8.11 | A: norm 7.312 exp 3.637 ratio 2.010 sA0 4.879 sA1 3.236 prA 12.04 | QKsv [3.033 0.83  0.631]
+L0H5 B: s0 2.189 s1/s0 0.248 cos(u,v) 0.298 pr 19.59 | A: norm 13.038 exp 5.499 ratio 2.371 sA0 10.314 sA1 5.468 prA 8.42 | QKsv [0.714 0.245 0.218]
+L1H0 B: s0 12.614 s1/s0 0.927 cos(u,v) 0.123 pr 17.21 | A: norm 21.707 exp 13.922 ratio 1.559 sA0 8.099 sA1 7.580 prA 23.91 | QKsv [4.574 4.12  3.512]
+L1H1 B: s0 19.649 s1/s0 0.868 cos(u,v) 0.145 pr 17.35 | A: norm 22.226 exp 16.559 ratio 1.342 sA0 6.583 sA1 6.009 prA 33.06 | QKsv [8.22  6.536 5.353]
+L1H2 B: s0 23.382 s1/s0 0.784 cos(u,v) 0.097 pr 17.52 | A: norm 19.517 exp 13.697 ratio 1.425 sA0 6.135 sA1 5.788 prA 29.45 | QKsv [9.237 7.49  6.58 ]
+L1H3 B: s0 21.107 s1/s0 0.823 cos(u,v) 0.004 pr 16.41 | A: norm 21.413 exp 13.532 ratio 1.582 sA0 7.767 sA1 6.864 prA 23.53 | QKsv [7.968 6.759 6.197]
+L1H4 B: s0 22.959 s1/s0 0.759 cos(u,v) 0.017 pr 16.20 | A: norm 22.066 exp 15.042 ratio 1.467 sA0 6.498 sA1 6.253 prA 27.90 | QKsv [7.592 6.122 5.689]
+L1H5 B: s0 20.942 s1/s0 0.876 cos(u,v) 0.020 pr 16.34 | A: norm 22.464 exp 15.834 ratio 1.419 sA0 6.208 sA1 6.019 prA 29.91 | QKsv [9.785 6.544 5.875]
+L2H0 B: s0 11.658 s1/s0 0.857 cos(u,v) 0.287 pr 45.89 | A: norm 22.814 exp 21.216 ratio 1.075 sA0 4.898 sA1 4.628 prA 54.04 | QKsv [7.124 4.648 4.231]
+L2H1 B: s0 9.237 s1/s0 0.773 cos(u,v) 0.139 pr 51.53 | A: norm 24.845 exp 23.277 ratio 1.067 sA0 5.468 sA1 5.157 prA 55.21 | QKsv [4.027 3.492 3.191]
+L2H2 B: s0 8.880 s1/s0 0.851 cos(u,v) 0.112 pr 49.42 | A: norm 28.707 exp 25.931 ratio 1.107 sA0 7.863 sA1 7.180 prA 50.92 | QKsv [4.009 3.238 2.493]
+L2H3 B: s0 8.529 s1/s0 0.932 cos(u,v) 0.119 pr 51.60 | A: norm 24.505 exp 22.594 ratio 1.085 sA0 6.180 sA1 5.800 prA 53.29 | QKsv [5.21  3.796 3.244]
+L2H4 B: s0 9.503 s1/s0 0.930 cos(u,v) 0.077 pr 49.67 | A: norm 23.279 exp 21.753 ratio 1.070 sA0 5.070 sA1 4.774 prA 54.49 | QKsv [4.94  4.09  3.885]
+L2H5 B: s0 9.605 s1/s0 0.885 cos(u,v) 0.028 pr 49.00 | A: norm 23.342 exp 21.943 ratio 1.064 sA0 4.840 sA1 4.693 prA 55.31 | QKsv [5.26  4.172 3.981]
+L3H0 B: s0 6.324 s1/s0 0.934 cos(u,v) 0.198 pr 57.95 | A: norm 29.683 exp 27.648 ratio 1.074 sA0 8.384 sA1 7.583 prA 52.68 | QKsv [3.324 3.216 3.14 ]
+L3H1 B: s0 4.572 s1/s0 0.969 cos(u,v) 0.037 pr 60.36 | A: norm 53.398 exp 40.979 ratio 1.303 sA0 13.854 sA1 13.612 prA 36.71 | QKsv [3.766 3.654 3.601]
+L3H2 B: s0 6.464 s1/s0 0.896 cos(u,v) 0.125 pr 51.89 | A: norm 35.243 exp 30.241 ratio 1.165 sA0 11.891 sA1 9.927 prA 45.38 | QKsv [2.672 2.333 2.269]
+L3H3 B: s0 6.851 s1/s0 0.825 cos(u,v) 0.143 pr 54.64 | A: norm 35.995 exp 31.696 ratio 1.136 sA0 12.434 sA1 10.397 prA 47.72 | QKsv [2.883 2.713 2.538]
+L3H4 B: s0 7.352 s1/s0 0.803 cos(u,v) 0.047 pr 55.46 | A: norm 31.778 exp 29.021 ratio 1.095 sA0 9.526 sA1 8.963 prA 50.90 | QKsv [3.274 2.642 2.508]
+L3H5 B: s0 3.865 s1/s0 0.868 cos(u,v) 0.041 pr 49.95 | A: norm 59.294 exp 41.635 ratio 1.424 sA0 21.979 sA1 19.201 prA 30.90 | QKsv [2.162 2.043 1.745]
+
+LN stats
+L0 ln1_w  mean  0.240 std  0.244 min -0.001 max  1.034 frac>1 0.00 frac<0.5 0.86
+L0 ln1_b  mean  0.001 std  0.029 min -0.096 max  0.091 frac>1 0.00 frac<0.5 1.00
+L0 ln2_w  mean  0.801 std  0.330 min  0.004 max  1.507 frac>1 0.30 frac<0.5 0.21
+L0 ln2_b  mean  0.002 std  0.068 min -0.499 max  0.333 frac>1 0.00 frac<0.5 1.00
+L1 ln1_w  mean  0.458 std  0.102 min  0.136 max  1.124 frac>1 0.00 frac<0.5 0.67
+L1 ln1_b  mean -0.005 std  0.167 min -1.471 max  1.154 frac>1 0.01 frac<0.5 0.99
+L1 ln2_w  mean  1.043 std  0.200 min -0.002 max  1.486 frac>1 0.69 frac<0.5 0.02
+L1 ln2_b  mean  0.001 std  0.136 min -0.360 max  0.369 frac>1 0.00 frac<0.5 1.00
+L2 ln1_w  mean  0.705 std  0.075 min  0.208 max  1.014 frac>1 0.00 frac<0.5 0.02
+L2 ln1_b  mean -0.001 std  0.153 min -1.382 max  1.053 frac>1 0.00 frac<0.5 0.99
+L2 ln2_w  mean  1.312 std  0.126 min  0.001 max  1.465 frac>1 0.99 frac<0.5 0.01
+L2 ln2_b  mean  0.005 std  0.154 min -0.376 max  0.389 frac>1 0.00 frac<0.5 1.00
+L3 ln1_w  mean  0.755 std  0.054 min  0.294 max  0.870 frac>1 0.00 frac<0.5 0.00
+L3 ln1_b  mean  0.012 std  0.085 min -0.607 max  0.650 frac>1 0.00 frac<0.5 0.99
+L3 ln2_w  mean  1.278 std  0.081 min  0.436 max  1.431 frac>1 0.99 frac<0.5 0.00
+L3 ln2_b  mean  0.004 std  0.128 min -0.673 max  0.307 frac>1 0.00 frac<0.5 1.00
+
+effective rank participation
+L0 W_q    pr 80.9 s0 8.252 s1 8.223 s2 7.963 s0/sum 0.028
+L0 W_k    pr 93.9 s0 7.646 s1 7.436 s2 7.330 s0/sum 0.026
+L0 W_v    pr 150.8 s0 4.339 s1 3.529 s2 3.270 s0/sum 0.024
+L0 W_o    pr 92.6 s0 7.103 s1 6.607 s2 4.268 s0/sum 0.045
+L0 W_fc   pr 157.3 s0 18.176 s1 11.018 s2 8.737 s0/sum 0.031
+L0 W_proj pr 177.1 s0 9.826 s1 7.351 s2 6.265 s0/sum 0.019
+L1 W_q    pr 115.3 s0 9.903 s1 7.797 s2 6.704 s0/sum 0.029
+L1 W_k    pr 106.7 s0 13.307 s1 9.933 s2 5.899 s0/sum 0.044
+L1 W_v    pr 147.4 s0 5.284 s1 4.966 s2 4.870 s0/sum 0.016
+L1 W_o    pr 183.7 s0 4.966 s1 3.241 s2 3.157 s0/sum 0.014
+L1 W_fc   pr 177.3 s0 21.488 s1 13.135 s2 12.804 s0/sum 0.020
+L1 W_proj pr 347.2 s0 8.193 s1 7.894 s2 7.199 s0/sum 0.006
+L2 W_q    pr 245.4 s0 5.796 s1 5.196 s2 4.809 s0/sum 0.009
+L2 W_k    pr 230.3 s0 10.663 s1 8.624 s2 4.989 s0/sum 0.019
+L2 W_v    pr 259.1 s0 3.706 s1 3.625 s2 3.579 s0/sum 0.007
+L2 W_o    pr 269.2 s0 4.102 s1 3.971 s2 3.558 s0/sum 0.008
+L2 W_fc   pr 323.7 s0 15.363 s1 8.021 s2 7.895 s0/sum 0.011
+L2 W_proj pr 331.8 s0 9.404 s1 9.187 s2 8.723 s0/sum 0.007
+L3 W_q    pr 252.7 s0 4.560 s1 4.239 s2 4.005 s0/sum 0.009
+L3 W_k    pr 259.9 s0 6.090 s1 4.899 s2 4.197 s0/sum 0.012
+L3 W_v    pr 246.7 s0 5.060 s1 4.904 s2 4.848 s0/sum 0.008
+L3 W_o    pr 225.4 s0 9.567 s1 8.759 s2 5.339 s0/sum 0.016
+L3 W_fc   pr 340.4 s0 14.162 s1 8.125 s2 7.915 s0/sum 0.010
+L3 W_proj pr 78.4 s0 26.309 s1 20.685 s2 19.699 s0/sum 0.036
+
+```

@@ -1,0 +1,30 @@
+{
+ "task": "exp3",
+ "net": "english",
+ "condition": "C1",
+ "provider": "openrouter",
+ "model": "nvidia/nemotron-3.5-super-vl:free",
+ "max_runs": 12,
+ "runs": 4,
+ "turns": 5,
+ "usage": {
+  "prompt_tokens": 49351,
+  "completion_tokens": 38006,
+  "total_tokens": 87357,
+  "cost": 0,
+  "is_byok": 0
+ },
+ "done": true,
+ "score": {
+  "choice_correct": false,
+  "p_true": null,
+  "true_copy_heads": [
+   "L3H1"
+  ],
+  "copy_named": [],
+  "copy_precision": null,
+  "copy_recall": 0.0,
+  "heads_labelled": 0,
+  "heads_expected": 24
+ }
+}

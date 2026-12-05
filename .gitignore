@@ -2,3 +2,9 @@
 .env
 __pycache__/
 *.py[cod]
+chess/docs/
+data/exp3/
+data/chess/
+data/gpt2/
+chess/models/
+.DS_Store

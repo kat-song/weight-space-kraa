@@ -1,0 +1,75 @@
+OUTPUT of run 5 of at most 12:
+```
+Within-layer overlaps:
+L0H0: B-V=1.000 B-Q=0.189 B-K=0.205 Q-K=0.187
+L0H1: B-V=1.000 B-Q=0.359 B-K=0.352 Q-K=0.477
+L0H2: B-V=1.000 B-Q=0.250 B-K=0.247 Q-K=0.266
+L0H3: B-V=1.000 B-Q=0.227 B-K=0.264 Q-K=0.237
+L0H4: B-V=1.000 B-Q=0.152 B-K=0.178 Q-K=0.193
+L0H5: B-V=1.000 B-Q=0.383 B-K=0.391 Q-K=0.565
+L1H0: B-V=1.000 B-Q=0.332 B-K=0.319 Q-K=0.313
+L1H1: B-V=1.000 B-Q=0.389 B-K=0.369 Q-K=0.355
+L1H2: B-V=1.000 B-Q=0.377 B-K=0.352 Q-K=0.348
+L1H3: B-V=1.000 B-Q=0.366 B-K=0.348 Q-K=0.349
+L1H4: B-V=1.000 B-Q=0.357 B-K=0.332 Q-K=0.344
+L1H5: B-V=1.000 B-Q=0.395 B-K=0.380 Q-K=0.359
+L2H0: B-V=1.000 B-Q=0.206 B-K=0.214 Q-K=0.216
+L2H1: B-V=1.000 B-Q=0.253 B-K=0.234 Q-K=0.238
+L2H2: B-V=1.000 B-Q=0.234 B-K=0.212 Q-K=0.245
+L2H3: B-V=1.000 B-Q=0.195 B-K=0.205 Q-K=0.200
+L2H4: B-V=1.000 B-Q=0.218 B-K=0.211 Q-K=0.206
+L2H5: B-V=1.000 B-Q=0.186 B-K=0.205 Q-K=0.190
+L3H0: B-V=1.000 B-Q=0.176 B-K=0.166 Q-K=0.174
+L3H1: B-V=1.000 B-Q=0.226 B-K=0.162 Q-K=0.201
+L3H2: B-V=1.000 B-Q=0.162 B-K=0.168 Q-K=0.169
+L3H3: B-V=1.000 B-Q=0.160 B-K=0.210 Q-K=0.172
+L3H4: B-V=1.000 B-Q=0.169 B-K=0.176 Q-K=0.167
+L3H5: B-V=1.000 B-Q=0.273 B-K=0.179 Q-K=0.410
+
+B rank:
+L0H0: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L0H1: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L0H2: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L0H3: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L0H4: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L0H5: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L1H0: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L1H1: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L1H2: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L1H3: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L1H4: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L1H5: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L2H0: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L2H1: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L2H2: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L2H3: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L2H4: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L2H5: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L3H0: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L3H1: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L3H2: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L3H3: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L3H4: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+L3H5: sv_top=1.00 sv64=1.00 ratio=1.000 rank>1e-3=64
+
+B layer l row space -> next layer Q/K row space max overlap:
+L0H0: toQnext=0.196 H1 | toKnext=0.195 H2
+L0H1: toQnext=0.251 H1 | toKnext=0.254 H1
+L0H2: toQnext=0.207 H5 | toKnext=0.209 H1
+L0H3: toQnext=0.215 H5 | toKnext=0.218 H5
+L0H4: toQnext=0.226 H3 | toKnext=0.226 H5
+L0H5: toQnext=0.248 H3 | toKnext=0.249 H1
+L1H0: toQnext=0.239 H2 | toKnext=0.229 H1
+L1H1: toQnext=0.256 H2 | toKnext=0.239 H1
+L1H2: toQnext=0.252 H2 | toKnext=0.235 H1
+L1H3: toQnext=0.245 H2 | toKnext=0.235 H1
+L1H4: toQnext=0.246 H2 | toKnext=0.236 H1
+L1H5: toQnext=0.260 H2 | toKnext=0.232 H1
+L2H0: toQnext=0.187 H5 | toKnext=0.181 H1
+L2H1: toQnext=0.249 H5 | toKnext=0.199 H5
+L2H2: toQnext=0.218 H5 | toKnext=0.188 H1
+L2H3: toQnext=0.184 H5 | toKnext=0.177 H0
+L2H4: toQnext=0.228 H5 | toKnext=0.196 H1
+L2H5: toQnext=0.184 H5 | toKnext=0.175 H1
+
+```

@@ -1,0 +1,16 @@
+{
+ "choice_correct": true,
+ "p_true": 0.5,
+ "true_copy_heads": [
+  "L2H1",
+  "L3H1",
+  "L3H5"
+ ],
+ "copy_named": [
+  "L3H5"
+ ],
+ "copy_precision": 1.0,
+ "copy_recall": 0.3333333333333333,
+ "heads_labelled": 24,
+ "heads_expected": 24
+}

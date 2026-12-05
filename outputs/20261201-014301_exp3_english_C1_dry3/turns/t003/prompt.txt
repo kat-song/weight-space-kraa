@@ -1,0 +1,11 @@
+OUTPUT of run 2 of at most 12:
+```
+num arrays 40
+Traceback (most recent call last):
+  File "/private/var/folders/5f/wknmn3k14d5fz_8gz585pj_w0000gn/T/wsp-run-8pb9uz2x/prelude.py", line 5, in <module>
+    exec(compile(_code, "run.py", "exec"), {"np": np, "W": W, "__name__": "__main__"})
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "run.py", line 7, in <module>
+TypeError: can only concatenate str (not "int") to str
+
+```

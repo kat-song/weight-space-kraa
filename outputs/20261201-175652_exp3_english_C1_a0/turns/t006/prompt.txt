@@ -1,0 +1,29 @@
+OUTPUT of run 5 of at most 12:
+```
+head: value-pass (Wo col space vs V row space), B symmetry class
+L0H0 Wo->V ang mean 0.355 >.9 0.00 | Q/K ang mean 0.396 >.9 0.00 | Bsym top [1.1  0.24] bot [-1.41 -0.74] | skew/sym 0.945
+L0H1 Wo->V ang mean 0.354 >.9 0.00 | Q/K ang mean 0.391 >.9 0.00 | Bsym top [0.4 0.2] bot [-0.79 -0.53] | skew/sym 0.890
+L0H2 Wo->V ang mean 0.376 >.9 0.00 | Q/K ang mean 0.701 >.9 0.42 | Bsym top [42.15 39.03] bot [-45.05 -43.52] | skew/sym 1.031
+L0H3 Wo->V ang mean 0.352 >.9 0.00 | Q/K ang mean 0.465 >.9 0.02 | Bsym top [4.96 2.25] bot [-3.97 -1.94] | skew/sym 0.847
+L0H4 Wo->V ang mean 0.351 >.9 0.00 | Q/K ang mean 0.396 >.9 0.00 | Bsym top [1.52 0.77] bot [-4.4  -1.19] | skew/sym 0.847
+L0H5 Wo->V ang mean 0.353 >.9 0.00 | Q/K ang mean 0.388 >.9 0.00 | Bsym top [0.77 0.3 ] bot [-1.42 -0.27] | skew/sym 0.939
+L1H0 Wo->V ang mean 0.417 >.9 0.00 | Q/K ang mean 0.503 >.9 0.03 | Bsym top [6.18 4.73] bot [-7.53 -6.57] | skew/sym 0.922
+L1H1 Wo->V ang mean 0.389 >.9 0.00 | Q/K ang mean 0.523 >.9 0.11 | Bsym top [9.58 7.97] bot [-11.56  -8.02] | skew/sym 0.903
+L1H2 Wo->V ang mean 0.380 >.9 0.00 | Q/K ang mean 0.528 >.9 0.14 | Bsym top [12.98  8.8 ] bot [-11.8   -9.34] | skew/sym 0.896
+L1H3 Wo->V ang mean 0.403 >.9 0.00 | Q/K ang mean 0.512 >.9 0.09 | Bsym top [11.1   8.47] bot [-11.68  -8.38] | skew/sym 0.909
+L1H4 Wo->V ang mean 0.387 >.9 0.00 | Q/K ang mean 0.516 >.9 0.09 | Bsym top [11.82  7.9 ] bot [-11.63  -9.59] | skew/sym 0.918
+L1H5 Wo->V ang mean 0.388 >.9 0.00 | Q/K ang mean 0.514 >.9 0.08 | Bsym top [10.89  9.49] bot [-10.92  -8.63] | skew/sym 0.938
+L2H0 Wo->V ang mean 0.412 >.9 0.00 | Q/K ang mean 0.405 >.9 0.00 | Bsym top [7.3  5.57] bot [-5.42 -4.71] | skew/sym 1.014
+L2H1 Wo->V ang mean 0.392 >.9 0.00 | Q/K ang mean 0.392 >.9 0.00 | Bsym top [5.45 4.29] bot [-4.32 -4.09] | skew/sym 0.984
+L2H2 Wo->V ang mean 0.374 >.9 0.00 | Q/K ang mean 0.387 >.9 0.00 | Bsym top [5.1  4.23] bot [-4.06 -3.61] | skew/sym 0.988
+L2H3 Wo->V ang mean 0.388 >.9 0.00 | Q/K ang mean 0.397 >.9 0.00 | Bsym top [4.18 4.07] bot [-5.13 -4.24] | skew/sym 1.003
+L2H4 Wo->V ang mean 0.378 >.9 0.00 | Q/K ang mean 0.397 >.9 0.00 | Bsym top [5.52 4.66] bot [-5.4  -4.87] | skew/sym 1.007
+L2H5 Wo->V ang mean 0.398 >.9 0.00 | Q/K ang mean 0.403 >.9 0.00 | Bsym top [5.11 4.68] bot [-5.39 -4.61] | skew/sym 1.008
+L3H0 Wo->V ang mean 0.443 >.9 0.00 | Q/K ang mean 0.397 >.9 0.00 | Bsym top [4.07 3.99] bot [-3.02 -2.83] | skew/sym 0.950
+L3H1 Wo->V ang mean 0.384 >.9 0.00 | Q/K ang mean 0.587 >.9 0.05 | Bsym top [3.61 3.57] bot [-3.11 -2.39] | skew/sym 0.807
+L3H2 Wo->V ang mean 0.371 >.9 0.00 | Q/K ang mean 0.366 >.9 0.00 | Bsym top [3.65 3.27] bot [-3.1 -2.8] | skew/sym 1.002
+L3H3 Wo->V ang mean 0.387 >.9 0.00 | Q/K ang mean 0.363 >.9 0.00 | Bsym top [3.94 2.94] bot [-2.96 -2.9 ] | skew/sym 1.015
+L3H4 Wo->V ang mean 0.372 >.9 0.00 | Q/K ang mean 0.359 >.9 0.00 | Bsym top [4.08 3.33] bot [-3.79 -2.86] | skew/sym 0.999
+L3H5 Wo->V ang mean 0.362 >.9 0.00 | Q/K ang mean 0.381 >.9 0.00 | Bsym top [2.34 2.07] bot [-1.94 -1.42] | skew/sym 0.976
+
+```

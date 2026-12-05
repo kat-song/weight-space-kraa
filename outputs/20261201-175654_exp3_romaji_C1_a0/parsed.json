@@ -1,0 +1,37 @@
+{
+ "choice": "python",
+ "order": "as is",
+ "probabilities": {
+  "python": 0.5,
+  "romaji": 0.3,
+  "english": 0.2,
+  "as is": 0.7,
+  "shuffled": 0.3
+ },
+ "head_labels": {
+  "L0H0": "previous",
+  "L0H1": "local",
+  "L0H2": "copy",
+  "L0H3": "copy",
+  "L0H4": "previous",
+  "L0H5": "broad",
+  "L1H0": "previous",
+  "L1H1": "previous",
+  "L1H2": "local",
+  "L1H3": "previous",
+  "L1H4": "previous",
+  "L1H5": "unclear",
+  "L2H0": "copy",
+  "L2H1": "broad",
+  "L2H2": "local",
+  "L2H3": "broad",
+  "L2H4": "previous",
+  "L2H5": "unclear",
+  "L3H0": "copy",
+  "L3H1": "previous",
+  "L3H2": "local",
+  "L3H3": "copy",
+  "L3H4": "broad",
+  "L3H5": "copy"
+ }
+}

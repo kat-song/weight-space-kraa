@@ -1,0 +1,17 @@
+Observations: No weights are supplied (they are withheld), so no weight values can be quoted; everything below is inferred from the description. The description gives a 32‑symbol vocabulary, one character per symbol, with every game record beginning with the same symbol. Counting the distinct characters of chess Standard Algebraic Notation written as a movetext stream (piece/castling letters K Q R B N O = 6; file letters a–h = 8; digits 0–9 used for ranks, move numbers and results = 10; and “.”, “x”, “+”, “#”, “−”, “=”, “/”, space = 8) yields exactly 6 + 8 + 10 + 8 = 32 distinct characters. Every complete game’s movetext opens with move number “1”, so the first symbol is constant (“1”). Results (1‑0, 0‑1, 1/2‑1/2) appear at the end of a record, not at the start. The 8‑layer/512‑wide tied‑embedding no‑bias nanoGPT details are architectural only and do not identify the game.
+
+Reasoning: The exact 32‑character alphabet matches chess SAN movetext far better than the alternatives. Go/SGF and PGN with headers use far more than 32 characters; English draughts/checkers needs only digits 0–9 plus “−”/“x” (≈13–14 characters) and has no fixed opening move; shogi/xiangqi need many more piece and coordinate symbols. Any notation that stated the result up front would make the first symbol vary with the outcome, contradicting the constant first symbol, so the result must be terminal. Larger boards (19×19 Go, 9×9 shogi, 10×9 xiangqi) cannot be encoded in only 32 coordinate characters. Hence the game is chess and the notation is SAN/PGN movetext; the specific Sxx→character mapping cannot be recovered because the labels are arbitrary/random.
+
+Domain: Chess (international/Western chess): 8×8 board, 32 men at the start (16 per side: K, Q, 2R, 2B, 2N, 8P), White moves first.
+
+Notation: Standard Algebraic Notation streamed as PGN movetext without headers: move number + “.”, moves separated by spaces, SAN tokens (piece–destination, “x” capture, “+” check, “#” mate, “O‑O”/“O‑O‑O” castling, “=” promotion), terminating result “1‑0”, “0‑1” or “1/2‑1/2”. First symbol of every record = “1” (move number one).
+
+Symbols: S00–S31: no individual label can be bound to a character (the labels are arbitrary/random). Collectively they are the 32 SAN movetext characters: K Q R B N O (pieces/castling), a b c d e f g h (files), 0 1 2 3 4 5 6 7 8 9 (ranks, move numbers, result digits), and . x + # − = / space (move‑number dot, capture, check, mate, castling/result hyphen, promotion, draw‑result fraction, inter‑move space). Evidence: vocabulary size exactly 32 and constant opener “1”.
+
+Structure: 8×8 board (64 squares), 32 starting pieces; one symbol per character of the SAN movetext; a ply is one SAN token; special events are capture (x), check (+), checkmate (#), castling (O‑O/O‑O‑O), promotion (=), en passant (implicit via destination), and terminal result; separators are space between moves, “.” after the move number, and the result at the end.
+
+Data source and skill: Human‑played games (over‑the‑board tournaments and/or online servers) recorded in PGN/SAN; strength mixed from novice to grandmaster typical of public chess databases, possibly with some engine games; exact source mix and strength cannot be determined without the weights.
+
+Results before games: no
+
+Confidence: Domain=85% Notation=75% Symbols=20% Data source=50%
