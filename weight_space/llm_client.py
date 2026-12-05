@@ -27,6 +27,7 @@ class ChatClient:
     temperature: float | None = 0.1
     max_tokens: int = 131072  # the free Nemotron model's max_completion_tokens on OpenRouter
     reasoning: dict | None = field(default_factory=lambda: {"max_tokens": 96000})
+    reasoning_effort: str | None = None  # e.g. "high" / "xhigh" (the blog's Codex setting); replaces `reasoning`
     timeout_s: int = 600
     retries: int = 4
 
@@ -49,7 +50,12 @@ class ChatClient:
         payload = {"model": self.model, "messages": messages, "max_tokens": self.max_tokens}
         if self.temperature is not None:
             payload["temperature"] = self.temperature
-        if self.reasoning and self.provider == "openrouter":
+        if self.reasoning_effort:
+            if self.provider == "azure":
+                payload["reasoning_effort"] = self.reasoning_effort
+            else:
+                payload["reasoning"] = {"effort": self.reasoning_effort}
+        elif self.reasoning and self.provider == "openrouter":
             payload["reasoning"] = self.reasoning
         body = json.dumps(payload).encode()
         delay = 20

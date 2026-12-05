@@ -3,8 +3,10 @@
 __pycache__/
 *.py[cod]
 chess/docs/
+data/exp1/
 data/exp3/
 data/chess/
 data/gpt2/
 chess/models/
 .DS_Store
+.claude/worktrees/

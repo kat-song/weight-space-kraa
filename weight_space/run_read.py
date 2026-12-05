@@ -59,14 +59,14 @@ def _chess_paths(net: str) -> tuple[Path, str, dict | None]:
 
 
 def converse(message: str, npz: Path | None, max_runs: int, client: ChatClient, out: Path,
-             allow_code: bool = True) -> dict:
+             allow_code: bool = True, system: str | None = None) -> dict:
     """The blog's loop: one ```python block per reply -> run it in the sandbox -> send back
     "OUTPUT of run k of at most N"; a reply without a code block is the final answer.
     Logs every turn under out/turns and every run in out/tool_calls.jsonl."""
     (out / "turns").mkdir(parents=True, exist_ok=True)
     (out / "message.txt").write_text(message)
     reasoning_budget = (client.reasoning or {}).get("max_tokens") or 0
-    messages = [{"role": "user", "content": message}]
+    messages = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": message}]
     runs, usage_total, final, truncated_turns, reasoning_capped_turns = 0, {}, None, [], []
     turn = 0
     with (out / "tool_calls.jsonl").open("w") as tool_log:
