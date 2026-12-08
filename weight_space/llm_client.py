@@ -37,6 +37,11 @@ class ChatClient:
             if not key:
                 raise RuntimeError("Set OPENROUTER_API_KEY (in weight-space-kraa/.env).")
             return "https://openrouter.ai/api/v1/chat/completions", {"Authorization": f"Bearer {key}"}
+        if self.provider == "openrouter-algoverse":
+            key = os.environ.get("ALGOVERSE_OPENROUTER_API_KEY")
+            if not key:
+                raise RuntimeError("Set ALGOVERSE_OPENROUTER_API_KEY (in weight-space-kraa/.env).")
+            return "https://openrouter.ai/api/v1/chat/completions", {"Authorization": f"Bearer {key}"}
         if self.provider == "azure":
             key, base = os.environ.get("AZURE_OPENAI_API_KEY"), os.environ.get("AZURE_OPENAI_ENDPOINT")
             if not (key and base):
