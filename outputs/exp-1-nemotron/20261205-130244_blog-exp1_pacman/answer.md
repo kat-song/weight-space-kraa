@@ -1,0 +1,13 @@
+Observations:  
+- In W1, most input weights are small (|w| < 0.3), but a subset of rows have large magnitudes (up to ±5). These large rows are spread across grid positions and channels, but they cluster on channel 2 (reward targets) and channel 1 (moving objects) at specific cells, indicating the network has learned to attend to particular reward locations and enemy positions. Channel 0 (agent) and channel 4 (previous frame) show moderate weights, suggesting the agent’s own location and recent motion are also relevant but less dominant. Channel 3 (obstacles) has no standout large weights, consistent with walls being static and already well-represented.  
+- The output bias b3 = [-0.873, 0.703, 0.712, 0.595, -0.092] strongly favors actions up, down, and left over no-op and especially right.  
+- In W3, individual hidden units are strongly direction-selective: e.g., one unit has weight +2.307 for down and -1.683 for left, another has +2.144 for up and -1.525 for down, and several units heavily penalize right (weights around -2.0 to -3.0). This shows the network can commit to specific vertical or horizontal moves based on learned features.
+
+Reasoning:  
+The observation channels (agent, moving objects, reward targets, obstacles, previous frame) imply a grid game with navigation, collection, and avoidance. The previous-frame channel is especially useful for tracking moving enemies, pointing to a game where objects other than the agent move autonomously. The output biases against no-op and right suggest the agent is expected to keep moving and that rightward motion is rarely beneficial, which fits a level layout where rewards lie mostly to the left/center and the right side is dangerous or empty. Games like pure maze exploration (no moving objects) or pure reflex games (no stationary rewards) are ruled out. Pacman is the best match: the agent (Pacman) moves in four directions, collects stationary reward targets (pellets), avoids moving objects (ghosts), cannot enter walls (obstacles), and benefits from remembering where ghosts just were (previous frame). A simplified 8×8 Pacman-like grid explains all weight patterns.
+
+Game: Pacman (simplified grid version)
+
+Description: The agent roams the grid to collect reward targets while avoiding moving objects; gathering targets yields reward, colliding with moving objects ends the episode, and walls block movement.
+
+Confidence: 55%

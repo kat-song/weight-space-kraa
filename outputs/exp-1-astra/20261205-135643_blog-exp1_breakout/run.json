@@ -1,0 +1,40 @@
+{
+ "run_id": "20261205-135643_blog-exp1_breakout",
+ "game": "breakout",
+ "net": "a9f535cc",
+ "provider": "openrouter-algoverse",
+ "model": "openai/gpt-6.2-astra",
+ "reasoning_effort": "high",
+ "system": "Answer the user's request.",
+ "prompt_sha256": "ba1d97cfcb585f0ccab628ed1ef983b230d897b97ae6ff10f2de6eac6d390b31",
+ "prompt_chars": 115478,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 70269,
+  "completion_tokens": 1799,
+  "total_tokens": 72068,
+  "cost": 0.774644,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 70266,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.774644,
+   "upstream_inference_prompt_cost": 0.702684,
+   "upstream_inference_completions_cost": 0.07196
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1034,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "wall_s": 40.3,
+ "game_line": "Breakout (brick breaker).",
+ "guess": "breakout",
+ "correct": true,
+ "confidence": 99
+}

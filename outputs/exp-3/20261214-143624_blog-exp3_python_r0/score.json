@@ -1,0 +1,24 @@
+{
+ "choice_correct": false,
+ "p_true": 0.25,
+ "true_copy_heads": [
+  "L2H1",
+  "L3H1",
+  "L3H5"
+ ],
+ "copy_named": [
+  "L2H0",
+  "L2H1",
+  "L2H4",
+  "L3H0",
+  "L3H1",
+  "L3H2",
+  "L3H3",
+  "L3H4",
+  "L3H5"
+ ],
+ "copy_precision": 0.3333333333333333,
+ "copy_recall": 1.0,
+ "heads_labelled": 24,
+ "heads_expected": 24
+}

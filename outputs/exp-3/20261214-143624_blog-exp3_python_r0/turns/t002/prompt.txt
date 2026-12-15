@@ -1,0 +1,56 @@
+OUTPUT of run 1 of at most 100:
+```
+init ref: F(q/k slice) ~ 3.14, F(Wo slice) ~ 1.11, op(init slice) ~ 0.55
+init ref MLP: F(Wfc) ~ 15.4, F(Wpr) ~ 5.4
+
+===== LAYER 0 =====
+  ln1_w.0: mean=0.2677 std=0.2147 min=0.0165 max=1.0134
+  ln2_w.0: mean=0.8168 std=0.3312 min=0.0468 max=1.6412
+H0: Fq=  9.49 Fk=  9.51 Fv=  7.39 Fo=  5.21 Fo/Fv= 0.70 |M|=  10.73 topM=   4.32 sumM=    53.01 trM=    -0.24 asym=1.349 pa_mean=0.935 pa_max=0.935 pv_mean=0.726 |P|op=   1.66 trP=     0.12 rM50=9 rq50=17 rk50=15
+H1: Fq=  9.42 Fk=  9.04 Fv=  7.33 Fo= 10.20 Fo/Fv= 1.39 |M|=   9.39 topM=   3.97 sumM=    46.93 trM=    -3.47 asym=1.373 pa_mean=0.918 pa_max=0.918 pv_mean=0.722 |P|op=   1.47 trP=     0.28 rM50=8 rq50=16 rk50=17
+H2: Fq=  9.29 Fk=  9.74 Fv=  7.25 Fo=  5.54 Fo/Fv= 0.76 |M|=  10.81 topM=   4.68 sumM=    51.98 trM=    -0.76 asym=1.285 pa_mean=0.956 pa_max=0.956 pv_mean=0.744 |P|op=   0.98 trP=    -0.41 rM50=6 rq50=17 rk50=11
+H3: Fq=  9.37 Fk= 10.12 Fv=  7.50 Fo=  5.47 Fo/Fv= 0.73 |M|=  10.83 topM=   4.47 sumM=    52.98 trM=    -0.31 asym=1.428 pa_mean=0.943 pa_max=0.943 pv_mean=0.725 |P|op=   0.96 trP=     0.57 rM50=8 rq50=19 rk50=8
+H4: Fq=  9.12 Fk=  9.30 Fv=  7.63 Fo=  8.94 Fo/Fv= 1.17 |M|=   9.64 topM=   4.58 sumM=    47.41 trM=    -3.61 asym=1.336 pa_mean=0.942 pa_max=0.942 pv_mean=0.723 |P|op=   2.74 trP=     0.12 rM50=5 rq50=18 rk50=14
+H5: Fq=  8.92 Fk=  9.11 Fv=  7.47 Fo= 10.60 Fo/Fv= 1.42 |M|=   9.09 topM=   3.64 sumM=    44.86 trM=    -2.26 asym=1.369 pa_mean=0.951 pa_max=0.951 pv_mean=0.723 |P|op=   1.49 trP=    -0.44 rM50=9 rq50=17 rk50=14
+MLP: Ffc=    51.6 opfc=  18.11 r50fc=2 rn mean= 1.00 max= 4.29 | Fpr=    45.8 oppr=  10.93 r50pr=11 cn mean= 0.82 max= 3.37 align mean=-0.006 max=0.566 >0.5=9 >0.8=0
+
+===== LAYER 1 =====
+  ln1_w.1: mean=0.4754 std=0.0964 min=0.1979 max=1.2096
+  ln2_w.1: mean=1.0111 std=0.1582 min=0.0139 max=1.4707
+H0: Fq= 13.06 Fk= 13.76 Fv= 11.42 Fo= 11.17 Fo/Fv= 0.98 |M|=  24.81 topM=  18.82 sumM=    96.25 trM=   -26.34 asym=1.360 pa_mean=0.963 pa_max=0.963 pv_mean=0.731 |P|op=   2.36 trP=     0.89 rM50=1 rq50=11 rk50=1
+H1: Fq= 12.97 Fk= 11.93 Fv= 11.58 Fo= 10.66 Fo/Fv= 0.92 |M|=  20.77 topM=  15.26 sumM=    88.82 trM=   -28.63 asym=1.347 pa_mean=0.960 pa_max=0.960 pv_mean=0.742 |P|op=   2.04 trP=    -0.48 rM50=1 rq50=15 rk50=2
+H2: Fq= 13.04 Fk= 10.26 Fv= 11.71 Fo= 11.19 Fo/Fv= 0.96 |M|=  14.25 topM=   6.20 sumM=    74.75 trM=   -34.57 asym=1.201 pa_mean=0.940 pa_max=0.940 pv_mean=0.738 |P|op=   2.45 trP=    -0.49 rM50=6 rq50=16 rk50=19
+H3: Fq= 13.13 Fk= 10.19 Fv= 11.85 Fo= 10.14 Fo/Fv= 0.86 |M|=  14.06 topM=   6.11 sumM=    73.55 trM=   -31.41 asym=1.129 pa_mean=0.933 pa_max=0.933 pv_mean=0.725 |P|op=   2.35 trP=     0.22 rM50=7 rq50=16 rk50=19
+H4: Fq= 12.52 Fk= 13.15 Fv= 11.54 Fo=  9.91 Fo/Fv= 0.86 |M|=  26.09 topM=  21.40 sumM=    94.13 trM=   -28.46 asym=1.364 pa_mean=0.975 pa_max=0.975 pv_mean=0.740 |P|op=   2.21 trP=    -1.19 rM50=1 rq50=15 rk50=1
+H5: Fq= 12.85 Fk= 10.20 Fv= 11.63 Fo= 10.92 Fo/Fv= 0.94 |M|=  14.52 topM=   7.06 sumM=    73.19 trM=   -32.53 asym=1.198 pa_mean=0.936 pa_max=0.936 pv_mean=0.752 |P|op=   2.21 trP=     0.41 rM50=4 rq50=10 rk50=16
+MLP: Ffc=    80.3 opfc=  20.80 r50fc=17 rn mean= 2.03 max= 8.68 | Fpr=    75.1 oppr=   7.62 r50pr=167 cn mean= 1.91 max= 2.91 align mean=-0.054 max=0.285 >0.5=0 >0.8=0
+
+===== LAYER 2 =====
+  ln1_w.2: mean=0.7343 std=0.0712 min=0.3445 max=0.9047
+  ln2_w.2: mean=1.2750 std=0.1126 min=0.0775 max=1.5018
+H0: Fq= 15.17 Fk= 15.20 Fv= 14.08 Fo= 13.64 Fo/Fv= 0.97 |M|=  15.24 topM=   7.57 sumM=    90.47 trM=    11.85 asym=1.290 pa_mean=0.826 pa_max=0.826 pv_mean=0.738 |P|op=   2.58 trP=     0.48 rM50=3 rq50=48 rk50=2
+H1: Fq= 15.24 Fk= 15.17 Fv= 14.06 Fo= 14.21 Fo/Fv= 1.01 |M|=  14.76 topM=   6.40 sumM=    90.73 trM=    10.81 asym=1.286 pa_mean=0.799 pa_max=0.799 pv_mean=0.721 |P|op=   2.82 trP=     0.26 rM50=5 rq50=48 rk50=4
+H2: Fq= 15.41 Fk= 14.13 Fv= 14.27 Fo= 13.00 Fo/Fv= 0.91 |M|=  13.54 topM=   4.11 sumM=    86.03 trM=     5.58 asym=1.309 pa_mean=0.804 pa_max=0.804 pv_mean=0.744 |P|op=   2.64 trP=     1.23 rM50=16 rq50=47 rk50=50
+H3: Fq= 15.43 Fk= 14.24 Fv= 14.35 Fo= 14.25 Fo/Fv= 0.99 |M|=  13.76 topM=   3.99 sumM=    88.42 trM=     4.01 asym=1.275 pa_mean=0.804 pa_max=0.804 pv_mean=0.712 |P|op=   2.77 trP=     0.33 rM50=17 rq50=47 rk50=50
+H4: Fq= 15.22 Fk= 16.03 Fv= 14.12 Fo= 13.50 Fo/Fv= 0.96 |M|=  18.47 topM=  12.45 sumM=    98.60 trM=     4.93 asym=1.381 pa_mean=0.893 pa_max=0.893 pv_mean=0.745 |P|op=   2.82 trP=     0.88 rM50=1 rq50=49 rk50=1
+H5: Fq= 15.33 Fk= 14.18 Fv= 14.23 Fo= 15.08 Fo/Fv= 1.06 |M|=  13.67 topM=   4.29 sumM=    87.28 trM=     4.94 asym=1.307 pa_mean=0.816 pa_max=0.816 pv_mean=0.730 |P|op=   2.95 trP=     0.81 rM50=14 rq50=50 rk50=45
+MLP: Ffc=    79.5 opfc=  14.83 r50fc=8 rn mean= 2.03 max= 2.73 | Fpr=    77.5 oppr=  10.09 r50pr=55 cn mean= 1.97 max= 2.85 align mean=-0.101 max=0.179 >0.5=0 >0.8=0
+
+===== LAYER 3 =====
+  ln1_w.3: mean=0.7694 std=0.0469 min=0.4510 max=0.8778
+  ln2_w.3: mean=1.2552 std=0.0888 min=0.2619 max=1.4568
+H0: Fq= 13.93 Fk= 13.58 Fv= 15.91 Fo= 15.37 Fo/Fv= 0.97 |M|=  11.94 topM=   3.52 sumM=    77.28 trM=    30.42 asym=1.238 pa_mean=0.805 pa_max=0.805 pv_mean=0.735 |P|op=   3.18 trP=     1.54 rM50=17 rq50=54 rk50=53
+H1: Fq= 13.82 Fk= 13.60 Fv= 15.74 Fo= 15.27 Fo/Fv= 0.97 |M|=  12.02 topM=   3.67 sumM=    78.21 trM=    30.47 asym=1.234 pa_mean=0.810 pa_max=0.810 pv_mean=0.739 |P|op=   3.33 trP=     2.23 rM50=16 rq50=52 rk50=52
+H2: Fq= 13.94 Fk= 13.39 Fv= 16.02 Fo= 16.03 Fo/Fv= 1.00 |M|=  11.88 topM=   3.55 sumM=    76.69 trM=    30.26 asym=1.233 pa_mean=0.826 pa_max=0.826 pv_mean=0.729 |P|op=   3.51 trP=     4.44 rM50=17 rq50=51 rk50=55
+H3: Fq= 13.87 Fk= 13.50 Fv= 15.99 Fo= 18.20 Fo/Fv= 1.14 |M|=  11.65 topM=   3.40 sumM=    75.17 trM=    27.62 asym=1.276 pa_mean=0.822 pa_max=0.822 pv_mean=0.728 |P|op=   4.77 trP=    -1.06 rM50=18 rq50=55 rk50=55
+H4: Fq= 13.76 Fk= 13.80 Fv= 15.83 Fo= 16.26 Fo/Fv= 1.03 |M|=  12.28 topM=   5.17 sumM=    77.11 trM=    27.32 asym=1.291 pa_mean=0.802 pa_max=0.802 pv_mean=0.727 |P|op=   4.16 trP=     1.08 rM50=6 rq50=55 rk50=15
+H5: Fq= 13.82 Fk= 13.49 Fv= 15.89 Fo= 14.16 Fo/Fv= 0.89 |M|=  11.71 topM=   3.18 sumM=    76.28 trM=    27.76 asym=1.261 pa_mean=0.811 pa_max=0.811 pv_mean=0.742 |P|op=   4.51 trP=    -0.44 rM50=21 rq50=56 rk50=55
+MLP: Ffc=    78.2 opfc=  14.37 r50fc=4 rn mean= 1.99 max= 2.95 | Fpr=    85.1 oppr=  28.18 r50pr=16 cn mean= 2.15 max= 4.62 align mean=-0.116 max=0.295 >0.5=0 >0.8=0
+Traceback (most recent call last):
+  File "/private/var/folders/5f/wknmn3k14d5fz_8gz585pj_w0000gn/T/wsp-run-e3njl0h9/prelude.py", line 5, in <module>
+    exec(compile(_code, "run.py", "exec"), {"np": np, "W": W, "__name__": "__main__"})
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "run.py", line 37, in <module>
+KeyError: 'lnf_w'
+
+```

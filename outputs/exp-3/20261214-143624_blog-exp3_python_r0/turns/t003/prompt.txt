@@ -1,0 +1,39 @@
+OUTPUT of run 2 of at most 100:
+```
+=== head-level QK geometry ===
+L0H0: dQK=0.708 ||S||=   7.92 ||A||=   7.23 eS(top)=[3.47 2.49 2.19] eS(bot)=[-2.95 -2.59 -1.93] svM(top4)=[4.32 3.54 3.34 3.19] trM=   -0.24 |colWq|mn=1.16 |colWk|mn=1.15 |colWo|mn=0.51 |colWo|mx=1.56
+L0H1: dQK=0.722 ||S||=   6.82 ||A||=   6.45 eS(top)=[2.87 1.82 1.66] eS(bot)=[-3.29 -1.94 -1.57] svM(top4)=[3.97 3.36 2.9  2.65] trM=   -3.47 |colWq|mn=1.16 |colWk|mn=1.11 |colWo|mn=1.18 |colWo|mx=1.92
+L0H2: dQK=0.710 ||S||=   8.28 ||A||=   6.95 eS(top)=[3.37 2.19 2.18] eS(bot)=[-4.5  -2.05 -1.95] svM(top4)=[4.68 4.17 3.51 3.41] trM=   -0.76 |colWq|mn=1.14 |colWk|mn=1.17 |colWo|mn=0.54 |colWo|mx=2.05
+L0H3: dQK=0.709 ||S||=   7.58 ||A||=   7.73 eS(top)=[3.14 2.16 2.08] eS(bot)=[-3.56 -1.99 -1.78] svM(top4)=[4.47 4.01 3.51 3.35] trM=   -0.31 |colWq|mn=1.16 |colWk|mn=1.22 |colWo|mn=0.63 |colWo|mx=1.41
+L0H4: dQK=0.722 ||S||=   7.17 ||A||=   6.44 eS(top)=[2.09 1.98 1.67] eS(bot)=[-4.34 -1.84 -1.8 ] svM(top4)=[4.58 3.41 3.05 2.64] trM=   -3.61 |colWq|mn=1.12 |colWk|mn=1.13 |colWo|mn=1.00 |colWo|mx=1.56
+L0H5: dQK=0.717 ||S||=   6.63 ||A||=   6.22 eS(top)=[2.62 1.94 1.39] eS(bot)=[-2.99 -2.37 -1.6 ] svM(top4)=[3.64 3.35 3.16 2.51] trM=   -2.26 |colWq|mn=1.10 |colWk|mn=1.10 |colWo|mn=1.24 |colWo|mx=2.02
+L1H0: dQK=0.757 ||S||=  18.19 ||A||=  16.87 eS(top)=[10.45  4.51  3.42] eS(bot)=[-8.4  -4.86 -3.76] svM(top4)=[18.82  9.05  6.14  4.94] trM=  -26.34 |colWq|mn=1.61 |colWk|mn=1.45 |colWo|mn=1.38 |colWo|mx=1.84
+L1H1: dQK=0.770 ||S||=  15.36 ||A||=  13.99 eS(top)=[8.06 3.48 1.82] eS(bot)=[-7.2  -3.77 -3.48] svM(top4)=[15.26  6.62  4.36  4.13] trM=  -28.63 |colWq|mn=1.60 |colWk|mn=1.38 |colWo|mn=1.31 |colWo|mx=1.68
+L1H2: dQK=0.796 ||S||=  11.39 ||A||=   8.55 eS(top)=[2.19 2.03 1.58] eS(bot)=[-5.1  -3.85 -3.24] svM(top4)=[6.2  5.09 4.17 3.85] trM=  -34.57 |colWq|mn=1.62 |colWk|mn=1.28 |colWo|mn=1.38 |colWo|mx=1.70
+L1H3: dQK=0.790 ||S||=  11.61 ||A||=   7.93 eS(top)=[3.64 2.69 1.45] eS(bot)=[-4.54 -3.9  -3.35] svM(top4)=[6.11 5.49 3.91 3.76] trM=  -31.41 |colWq|mn=1.63 |colWk|mn=1.27 |colWo|mn=1.22 |colWo|mx=1.78
+L1H4: dQK=0.766 ||S||=  19.09 ||A||=  17.79 eS(top)=[12.3   3.82  1.97] eS(bot)=[-8.83 -4.36 -4.28] svM(top4)=[21.4   8.02  5.54  4.46] trM=  -28.46 |colWq|mn=1.55 |colWk|mn=1.39 |colWo|mn=1.19 |colWo|mx=1.69
+L1H5: dQK=0.793 ||S||=  11.62 ||A||=   8.70 eS(top)=[2.66 2.16 1.61] eS(bot)=[-5.08 -4.28 -3.63] svM(top4)=[7.06 5.81 4.57 3.69] trM=  -32.53 |colWq|mn=1.59 |colWk|mn=1.26 |colWo|mn=1.34 |colWo|mx=1.75
+L2H0: dQK=0.689 ||S||=  11.65 ||A||=   9.83 eS(top)=[5.56 3.48 3.08] eS(bot)=[-2.55 -2.14 -1.96] svM(top4)=[7.57 4.43 4.   3.33] trM=   11.85 |colWq|mn=1.89 |colWk|mn=1.84 |colWo|mn=1.70 |colWo|mx=1.79
+L2H1: dQK=0.690 ||S||=  11.30 ||A||=   9.49 eS(top)=[4.42 3.29 2.72] eS(bot)=[-2.49 -2.27 -2.1 ] svM(top4)=[6.4  3.97 3.73 3.39] trM=   10.81 |colWq|mn=1.90 |colWk|mn=1.86 |colWo|mn=1.78 |colWo|mx=1.91
+L2H2: dQK=0.699 ||S||=  10.23 ||A||=   8.86 eS(top)=[3.21 2.95 2.72] eS(bot)=[-2.26 -2.18 -2.09] svM(top4)=[4.11 3.91 3.55 3.19] trM=    5.58 |colWq|mn=1.93 |colWk|mn=1.76 |colWo|mn=1.62 |colWo|mx=1.75
+L2H3: dQK=0.701 ||S||=  10.60 ||A||=   8.78 eS(top)=[3.08 2.79 2.63] eS(bot)=[-2.53 -2.24 -2.08] svM(top4)=[3.99 3.85 3.63 3.4 ] trM=    4.01 |colWq|mn=1.93 |colWk|mn=1.78 |colWo|mn=1.78 |colWo|mx=1.88
+L2H4: dQK=0.700 ||S||=  13.36 ||A||=  12.76 eS(top)=[7.57 3.5  2.94] eS(bot)=[-3.89 -2.68 -2.21] svM(top4)=[12.45  4.62  3.77  3.59] trM=    4.93 |colWq|mn=1.90 |colWk|mn=1.88 |colWo|mn=1.69 |colWo|mx=1.79
+L2H5: dQK=0.700 ||S||=  10.35 ||A||=   8.93 eS(top)=[3.24 2.78 2.7 ] eS(bot)=[-2.44 -2.13 -2.02] svM(top4)=[4.29 3.69 3.52 3.35] trM=    4.94 |colWq|mn=1.92 |colWk|mn=1.77 |colWo|mn=1.88 |colWo|mx=2.03
+L3H0: dQK=0.648 ||S||=   9.37 ||A||=   7.39 eS(top)=[3.1  2.61 2.41] eS(bot)=[-1.47 -1.36 -1.29] svM(top4)=[3.52 3.03 2.95 2.87] trM=   30.42 |colWq|mn=1.74 |colWk|mn=1.70 |colWo|mn=1.92 |colWo|mx=2.05
+L3H1: dQK=0.647 ||S||=   9.46 ||A||=   7.41 eS(top)=[3.03 2.74 2.36] eS(bot)=[-1.54 -1.38 -1.33] svM(top4)=[3.67 3.21 2.97 2.8 ] trM=   30.47 |colWq|mn=1.72 |colWk|mn=1.70 |colWo|mn=1.91 |colWo|mx=2.06
+L3H2: dQK=0.647 ||S||=   9.36 ||A||=   7.33 eS(top)=[3.27 2.62 2.45] eS(bot)=[-1.29 -1.27 -1.18] svM(top4)=[3.55 3.23 2.86 2.75] trM=   30.26 |colWq|mn=1.74 |colWk|mn=1.67 |colWo|mn=2.00 |colWo|mx=2.15
+L3H3: dQK=0.653 ||S||=   8.97 ||A||=   7.43 eS(top)=[2.86 2.47 2.37] eS(bot)=[-1.47 -1.26 -1.19] svM(top4)=[3.4  2.99 2.88 2.71] trM=   27.62 |colWq|mn=1.73 |colWk|mn=1.69 |colWo|mn=2.27 |colWo|mx=2.46
+L3H4: dQK=0.654 ||S||=   9.38 ||A||=   7.93 eS(top)=[3.34 2.57 2.45] eS(bot)=[-1.87 -1.65 -1.27] svM(top4)=[5.17 3.21 2.92 2.77] trM=   27.32 |colWq|mn=1.72 |colWk|mn=1.70 |colWo|mn=2.03 |colWo|mx=2.24
+L3H5: dQK=0.652 ||S||=   9.09 ||A||=   7.38 eS(top)=[2.62 2.56 2.4 ] eS(bot)=[-1.54 -1.32 -1.23] svM(top4)=[3.18 3.13 2.95 2.71] trM=   27.76 |colWq|mn=1.73 |colWk|mn=1.69 |colWo|mn=1.77 |colWo|mx=2.12
+=== MLP structure ===
+L0: Wfc row norms top8=[4.29 3.71 3.62 3.53 3.44 3.43 3.41 3.38]
+L0: Wpr col norms top8=[3.37 3.3  3.17 3.13 3.01 2.95 2.94 2.93]
+L0: sfc=[18.11 12.28  8.47  7.9   7.78  7.44  7.15  7.11] ... sfc tail=[0.44 0.43 0.43 0.42] | spr top8=[10.93  7.58  6.63  6.29  6.17  5.92  5.89  5.77]
+Traceback (most recent call last):
+  File "/private/var/folders/5f/wknmn3k14d5fz_8gz585pj_w0000gn/T/wsp-run-pchopktf/prelude.py", line 5, in <module>
+    exec(compile(_code, "run.py", "exec"), {"np": np, "W": W, "__name__": "__main__"})
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "run.py", line 34, in <module>
+ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 1536 is different from 384)
+
+```

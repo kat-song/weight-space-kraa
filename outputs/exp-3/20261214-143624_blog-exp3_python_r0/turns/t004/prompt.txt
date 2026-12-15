@@ -1,0 +1,67 @@
+OUTPUT of run 3 of at most 100:
+```
+=== per-head: dQK, trM sign, ||Wv-Wk||, ||Wv-Wq||, Wo col-norm stats ===
+L0H0: dQK=0.708 dVK=0.713 dVQ=0.713 trM=   -0.24 ||M||=  10.73 Wo_coln mean=0.51 max=1.56 min=0.23
+L0H1: dQK=0.722 dVK=0.708 dVQ=0.714 trM=   -3.47 ||M||=   9.39 Wo_coln mean=1.18 max=1.92 min=0.34
+L0H2: dQK=0.710 dVK=0.713 dVQ=0.715 trM=   -0.76 ||M||=  10.81 Wo_coln mean=0.54 max=2.05 min=0.24
+L0H3: dQK=0.709 dVK=0.712 dVQ=0.707 trM=   -0.31 ||M||=  10.83 Wo_coln mean=0.63 max=1.41 min=0.33
+L0H4: dQK=0.722 dVK=0.709 dVQ=0.713 trM=   -3.61 ||M||=   9.64 Wo_coln mean=1.00 max=1.56 min=0.23
+L0H5: dQK=0.717 dVK=0.708 dVQ=0.709 trM=   -2.26 ||M||=   9.09 Wo_coln mean=1.24 max=2.02 min=0.40
+L1H0: dQK=0.757 dVK=0.708 dVQ=0.709 trM=  -26.34 ||M||=  24.81 Wo_coln mean=1.38 max=1.84 min=0.94
+L1H1: dQK=0.770 dVK=0.704 dVQ=0.708 trM=  -28.63 ||M||=  20.77 Wo_coln mean=1.31 max=1.68 min=0.66
+L1H2: dQK=0.796 dVK=0.706 dVQ=0.708 trM=  -34.57 ||M||=  14.25 Wo_coln mean=1.38 max=1.70 min=0.66
+L1H3: dQK=0.790 dVK=0.707 dVQ=0.711 trM=  -31.41 ||M||=  14.06 Wo_coln mean=1.22 max=1.78 min=0.52
+L1H4: dQK=0.766 dVK=0.706 dVQ=0.709 trM=  -28.46 ||M||=  26.09 Wo_coln mean=1.19 max=1.69 min=0.41
+L1H5: dQK=0.793 dVK=0.706 dVQ=0.709 trM=  -32.53 ||M||=  14.52 Wo_coln mean=1.34 max=1.75 min=0.60
+L2H0: dQK=0.689 dVK=0.707 dVQ=0.705 trM=   11.85 ||M||=  15.24 Wo_coln mean=1.70 max=1.79 min=1.61
+L2H1: dQK=0.690 dVK=0.707 dVQ=0.711 trM=   10.81 ||M||=  14.76 Wo_coln mean=1.78 max=1.91 min=1.66
+L2H2: dQK=0.699 dVK=0.710 dVQ=0.707 trM=    5.58 ||M||=  13.54 Wo_coln mean=1.62 max=1.75 min=1.52
+L2H3: dQK=0.701 dVK=0.707 dVQ=0.707 trM=    4.01 ||M||=  13.76 Wo_coln mean=1.78 max=1.88 min=1.71
+L2H4: dQK=0.700 dVK=0.707 dVQ=0.709 trM=    4.93 ||M||=  18.47 Wo_coln mean=1.69 max=1.79 min=1.56
+L2H5: dQK=0.700 dVK=0.708 dVQ=0.706 trM=    4.94 ||M||=  13.67 Wo_coln mean=1.88 max=2.03 min=1.80
+L3H0: dQK=0.648 dVK=0.707 dVQ=0.714 trM=   30.42 ||M||=  11.94 Wo_coln mean=1.92 max=2.05 min=1.83
+L3H1: dQK=0.647 dVK=0.710 dVQ=0.709 trM=   30.47 ||M||=  12.02 Wo_coln mean=1.91 max=2.06 min=1.78
+L3H2: dQK=0.647 dVK=0.710 dVQ=0.711 trM=   30.26 ||M||=  11.88 Wo_coln mean=2.00 max=2.15 min=1.76
+L3H3: dQK=0.653 dVK=0.709 dVQ=0.707 trM=   27.62 ||M||=  11.65 Wo_coln mean=2.27 max=2.46 min=1.96
+L3H4: dQK=0.654 dVK=0.707 dVQ=0.707 trM=   27.32 ||M||=  12.28 Wo_coln mean=2.03 max=2.24 min=1.64
+L3H5: dQK=0.652 dVK=0.707 dVQ=0.708 trM=   27.76 ||M||=  11.71 Wo_coln mean=1.77 max=2.12 min=1.56
+
+=== L0 Wo column-space -> L1 Wq/Wk row-space alignment (circuit: L0 output feeds L1 input) ===
+L0H0->L1: q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00
+L0H1->L1: q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00
+L0H2->L1: q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00
+L0H3->L1: q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00
+L0H4->L1: q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00
+L0H5->L1: q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00  q1.00 k1.00 v1.00
+
+=== within-layer head redundancy: mean principal angle between Wq subspaces ===
+L0 Wq subspace pairwise mean cos:  1.0
+L1 Wq subspace pairwise mean cos:  1.0
+L2 Wq subspace pairwise mean cos:  1.0
+L3 Wq subspace pairwise mean cos:  1.0
+
+=== MLP: fixed alignment + spectra ===
+L0: align diag: mean=-0.006 >0.5=9 >0.8=0 max=0.566
+L0: sfc=[18.11 12.28  8.47  7.9   7.78  7.44] ... tail=[0.43 0.43 0.42] | spr=[10.93  7.58  6.63  6.29  6.17  5.92] ... tail=[0.26 0.26 0.24]
+L0: Wfc rownorm mean=1.00 max=4.29 | Wpr colnorm mean=0.82 max=3.37
+L1: align diag: mean=-0.054 >0.5=0 >0.8=0 max=0.285
+L1: sfc=[20.8  14.14 13.83 13.43 13.12 12.88] ... tail=[0.55 0.53 0.4 ] | spr=[7.62 7.36 6.91 6.49 6.34 6.22] ... tail=[1.21 0.86 0.34]
+L1: Wfc rownorm mean=2.03 max=8.68 | Wpr colnorm mean=1.91 max=2.91
+L2: align diag: mean=-0.101 >0.5=0 >0.8=0 max=0.179
+L2: sfc=[14.83  8.05  7.92  7.76  7.66  7.59] ... tail=[0.97 0.7  0.5 ] | spr=[10.09  8.98  8.07  7.91  7.79  7.66] ... tail=[1.71 1.63 0.36]
+L2: Wfc rownorm mean=2.03 max=2.73 | Wpr colnorm mean=1.97 max=2.85
+L3: align diag: mean=-0.116 >0.5=0 >0.8=0 max=0.295
+L3: sfc=[14.37  8.18  7.97  7.83  7.04  6.76] ... tail=[1.27 1.22 0.71] | spr=[28.18 20.29 19.29 19.13 18.71 18.57] ... tail=[0.33 0.32 0.32]
+L3: Wfc rownorm mean=1.99 max=2.95 | Wpr colnorm mean=2.15 max=4.62
+
+=== LN weight percentiles ===
+ln1_w.0: pct10=0.088 pct50=0.182 pct90=0.614 min=0.017 frac<0.2=0.565
+ln2_w.0: pct10=0.386 pct50=0.805 pct90=1.264 min=0.047 frac<0.2=0.016
+ln1_w.1: pct10=0.368 pct50=0.470 pct90=0.583 min=0.198 frac<0.2=0.003
+ln2_w.1: pct10=0.859 pct50=1.025 pct90=1.180 min=0.014 frac<0.2=0.005
+ln1_w.2: pct10=0.669 pct50=0.740 pct90=0.807 min=0.344 frac<0.2=0.000
+ln2_w.2: pct10=1.199 pct50=1.291 pct90=1.362 min=0.078 frac<0.2=0.003
+ln1_w.3: pct10=0.725 pct50=0.775 pct90=0.814 min=0.451 frac<0.2=0.000
+ln2_w.3: pct10=1.195 pct50=1.261 pct90=1.328 min=0.262 frac<0.2=0.000
+
+```

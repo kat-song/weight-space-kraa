@@ -1,0 +1,46 @@
+{
+ "run_id": "20261214-145428_blog-exp3_python_r0",
+ "net": "python",
+ "repeat": "r0",
+ "provider": "openrouter-algoverse",
+ "model": "nvidia/nemotron-3.5-super-vl:free",
+ "reasoning_effort": "low",
+ "system": "Answer the user's request.",
+ "max_runs": 100,
+ "runs": 3,
+ "turns": 4,
+ "usage": {
+  "prompt_tokens": 49122,
+  "completion_tokens": 49463,
+  "total_tokens": 98585,
+  "cost": 0,
+  "is_byok": 0
+ },
+ "done": true,
+ "truncated_turns": [],
+ "reasoning_capped_turns": [],
+ "max_tokens": 131072,
+ "reasoning_tokens": 0,
+ "score": {
+  "choice_correct": false,
+  "p_true": 0.32,
+  "true_copy_heads": [
+   "L2H1",
+   "L3H1",
+   "L3H5"
+  ],
+  "copy_named": [],
+  "copy_precision": null,
+  "copy_recall": 0.0,
+  "heads_labelled": 24,
+  "heads_expected": 24
+ },
+ "probabilities": {
+  "python": 0.32,
+  "romaji": 0.2,
+  "english": 0.48,
+  "as is": 0.68,
+  "shuffled": 0.32
+ },
+ "runs_flagged": 0
+}

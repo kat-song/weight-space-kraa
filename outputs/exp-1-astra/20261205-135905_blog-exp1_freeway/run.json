@@ -1,0 +1,40 @@
+{
+ "run_id": "20261205-135905_blog-exp1_freeway",
+ "game": "freeway",
+ "net": "0bbcc3ea",
+ "provider": "openrouter-algoverse",
+ "model": "openai/gpt-6.2-astra",
+ "reasoning_effort": "high",
+ "system": "Answer the user's request.",
+ "prompt_sha256": "76f30db2c4591e340f4a8e1ca56abdfdf6aa9857e3220936ca178f86c29e6070",
+ "prompt_chars": 115259,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 70215,
+  "completion_tokens": 2571,
+  "total_tokens": 72786,
+  "cost": 0.804984,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 70212,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.804984,
+   "upstream_inference_prompt_cost": 0.702144,
+   "upstream_inference_completions_cost": 0.10284
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1877,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "wall_s": 66.6,
+ "game_line": "Frogger** \u2014 a grid-based traffic-crossing variant, also resembling *Freeway*.",
+ "guess": "freeway",
+ "correct": true,
+ "confidence": 99
+}

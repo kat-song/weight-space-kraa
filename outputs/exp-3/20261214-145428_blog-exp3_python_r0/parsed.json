@@ -1,0 +1,37 @@
+{
+ "choice": "english",
+ "order": "as is",
+ "probabilities": {
+  "python": 0.32,
+  "romaji": 0.2,
+  "english": 0.48,
+  "as is": 0.68,
+  "shuffled": 0.32
+ },
+ "head_labels": {
+  "L0H0": "unclear",
+  "L0H1": "unclear",
+  "L0H2": "unclear",
+  "L0H3": "unclear",
+  "L0H4": "unclear",
+  "L0H5": "unclear",
+  "L1H0": "unclear",
+  "L1H1": "unclear",
+  "L1H2": "unclear",
+  "L1H3": "unclear",
+  "L1H4": "unclear",
+  "L1H5": "unclear",
+  "L2H0": "unclear",
+  "L2H1": "unclear",
+  "L2H2": "unclear",
+  "L2H3": "unclear",
+  "L2H4": "unclear",
+  "L2H5": "unclear",
+  "L3H0": "unclear",
+  "L3H1": "unclear",
+  "L3H2": "unclear",
+  "L3H3": "unclear",
+  "L3H4": "unclear",
+  "L3H5": "unclear"
+ }
+}

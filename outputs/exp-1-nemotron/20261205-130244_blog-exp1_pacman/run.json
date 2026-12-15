@@ -1,0 +1,40 @@
+{
+ "run_id": "20261205-130244_blog-exp1_pacman",
+ "game": "pacman",
+ "net": "bdf99279",
+ "provider": "openrouter",
+ "model": "nvidia/nemotron-3.5-super-vl:free",
+ "reasoning_effort": "high",
+ "system": "Answer the user's request.",
+ "prompt_sha256": "1c75e66aab1e611bdb07a87d6f70e3d2ba3d149e58f259b5ad7a485661244acf",
+ "prompt_chars": 115394,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 104807,
+  "completion_tokens": 8944,
+  "total_tokens": 113751,
+  "cost": 0,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 104064,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0,
+   "upstream_inference_prompt_cost": 0,
+   "upstream_inference_completions_cost": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8382,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "wall_s": 70.5,
+ "game_line": "Pacman (simplified grid version)",
+ "guess": "pacman",
+ "correct": true,
+ "confidence": 55
+}
