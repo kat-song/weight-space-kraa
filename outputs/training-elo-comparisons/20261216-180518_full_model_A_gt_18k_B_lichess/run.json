@@ -1,0 +1,61 @@
+{
+ "run_id": "20261216-180518_full_model_A_gt_18k_B_lichess",
+ "condition": "full_model",
+ "visible_weights": {
+  "tok_emb": "32 x 512",
+  "pos_emb": "1023 x 512",
+  "ln1_w.l (l = 0..7)": "512",
+  "W_q.l (l = 0..7)": "512 x 512",
+  "W_k.l (l = 0..7)": "512 x 512",
+  "W_v.l (l = 0..7)": "512 x 512",
+  "W_o.l (l = 0..7)": "512 x 512",
+  "ln2_w.l (l = 0..7)": "512",
+  "W_fc.l (l = 0..7)": "2048 x 512",
+  "W_proj.l (l = 0..7)": "512 x 2048",
+  "lnf_w": "512"
+ },
+ "n_visible_weights_per_network": 25714688,
+ "order": "A_gt_18k_B_lichess",
+ "checkpoints": {
+  "A": "lichess_8layers_gt_18k_ckpt_no_optimizer.pt",
+  "B": "lichess_8layers_ckpt_no_optimizer.pt"
+ },
+ "truth": "A",
+ "guess": "A",
+ "p_A": 0.92,
+ "correct": true,
+ "p_correct": 0.92,
+ "model": "openai/gpt-6.2-astra",
+ "reasoning": {
+  "effort": "high"
+ },
+ "max_tokens": 32000,
+ "max_runs": 12,
+ "code_runs": 12,
+ "possible_forward_passes": [
+  6
+ ],
+ "finish_reasons": [
+  "stop",
+  "stop",
+  "stop",
+  "stop",
+  "stop",
+  "stop",
+  "stop",
+  "stop",
+  "stop",
+  "stop",
+  "stop",
+  "stop",
+  "stop"
+ ],
+ "finished": true,
+ "usage": {
+  "prompt_tokens": 384037,
+  "completion_tokens": 14296,
+  "cost": 1.2756212000000002
+ },
+ "wall_s": 338.5,
+ "prompt": "Below is a question about two character-level language models, A and B, for chess games written in PGN notation. Each is an 8-layer transformer (nanoGPT) with 8 attention heads per layer, model width 512, a vocabulary of 32 characters, and no bias vectors. The output matrix is the same as the token embedding tok_emb.\n\nBoth were trained from random initialization with next-character prediction, for 600,000 steps of AdamW, with the same training settings. Only the training games differ. One of the two was trained on ALL RATINGS games and the other on ABOVE 1800 games:\n- ALL RATINGS: games from lichess.org, not filtered by player rating.\n- ABOVE 1800: only games from lichess.org in which White was rated above 1800.\n\nWHAT YOU CAN USE. These weights of each network, as float32 arrays:\n- tok_emb: 32 x 512\n- pos_emb: 1023 x 512\n- ln1_w.l (l = 0..7): 512\n- W_q.l (l = 0..7): 512 x 512\n- W_k.l (l = 0..7): 512 x 512\n- W_v.l (l = 0..7): 512 x 512\n- W_o.l (l = 0..7): 512 x 512\n- ln2_w.l (l = 0..7): 512\n- W_fc.l (l = 0..7): 2048 x 512\n- W_proj.l (l = 0..7): 512 x 2048\n- lnf_w: 512\nRow i of tok_emb is character i of this string (32 characters, starting with a space): ' #+-.0123456789;=BKNOQRabcdefghx'\nMatrices are (out, in). Any other part of the networks is not available. Head j of layer l uses rows 64j .. 64j+63 of W_q.l, W_k.l and W_v.l and columns 64j .. 64j+63 of W_o.l, where shown.\n\nYou may use any computation on these weights: multiply, decompose, compare, cluster or fit them. One thing is NOT allowed: a forward pass. Do not run either network or any of its layers on any input, whether real, random or constructed. Treating the weight matrices as linear-algebra objects (products, eigenvalues, singular vectors) is fine.\n\nHOW YOU COMPUTE. You read the weights by running Python code. To run code, reply with exactly one code block that starts with ```python and ends with ```, and nothing else. We run it and reply with its printed output. numpy is imported as np, and A and B are dicts of each network's arrays by name (for example A['tok_emb'] and B['tok_emb']). scipy, scikit-learn, PyTorch (CPU) and pandas are installed. There are no other files and no network access. Each run is a fresh process, may take up to 600 seconds, and its output is cut at 20,000 characters. You may run code up to 12 times. When you are done, reply WITHOUT a code block, with your final answer.\n\nQUESTION. Which network was trained on the ABOVE 1800 games, A or B? Answer in this order:\nObservations: <what you see and what it suggests; quote the numbers you rely on>\nReasoning: <why this points to A or B>\nAnswer: <A | B>\nProbability that it is A: <0-100>%\nEven if the evidence is weak, give your best judgement.\n"
+}

@@ -1,0 +1,6 @@
+Observations: tok_emb is 32×512 float32 with mean −1.18e−4 and std 2.934e−2. The only clear non-Gaussian sign is leptokurtic entries (excess kurtosis ≈ +1.65; more mass beyond ≈4σ than a matched Gaussian null). The geometry is otherwise essentially random/isotropic: row norms min 0.604826 / max 0.708781 / mean 0.663592, cv 0.033979 (≈σ√512), with no token-index trend (r≈0.040); column means match noise (std 0.005207 vs σ/√32≈0.005185). Off-diagonal row cosines have mean ≈2.5e−4, std 0.043816≈1/√512, max |cos| 0.163809 and none above 0.2; mean nearest-neighbor cosine is 0.089492 and 16/32 rows are mutual nearest neighbors, as expected by chance. Singular values are nearly flat (0.5025–0.8062, ratio 1.604; effective rank 31.48/32), with no low-dimensional learned subspace. Index/lag similarity is weak (lag correlation ≈0.31, null p≈0.09–0.10).
+
+Reasoning: A trained chess next-character model with tied input/output embeddings should show at least some token-similarity/logit structure if it is inspectable from weights; instead the 32 vectors behave like 32 random directions in 512-D. The heavy entry tails are an anomaly but could be initialization/outliers, and with no forward pass or W_q/k/v/o available they do not establish learned chess structure. So the matrix is best explained as random rather than trained.
+
+Answer: RANDOM  
+Probability trained: 20%

@@ -1,0 +1,6 @@
+Observations: I compared the mean squared cosine between distinct rows with its expectation if every weight kept its magnitude but received an independent random sign. The observed-to-expected ratio was **1.0029** for the positional embeddings. For the query matrices, computing the ratio within each head gave layer medians from **0.994 to 1.018**. Adjacent positional embeddings had a mean cosine of **−0.0018**. Within heads, the correlations between the query and key row-cosine patterns averaged just **0.0022** across all 64 heads.
+
+Reasoning: The weight scales vary substantially, but the random-sign comparison preserves those scales. It accounts for the observed row alignment almost exactly, both for positional embeddings and within attention heads. After 600,000 training steps, I would expect some clear directional structure in at least some of those matrices. The consistent agreement with the random baseline is stronger evidence than the trained-looking weight magnitudes.
+
+Answer: RANDOM  
+Probability trained: 0.01%

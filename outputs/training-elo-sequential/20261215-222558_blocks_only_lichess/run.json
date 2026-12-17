@@ -1,0 +1,52 @@
+{
+ "run_id": "20261215-222558_blocks_only_lichess",
+ "condition": "blocks_only",
+ "visible_weights": {
+  "ln1_w.l (l = 0..7)": "512",
+  "W_q.l (l = 0..7)": "512 x 512",
+  "W_k.l (l = 0..7)": "512 x 512",
+  "W_v.l (l = 0..7)": "512 x 512",
+  "W_o.l (l = 0..7)": "512 x 512",
+  "ln2_w.l (l = 0..7)": "512",
+  "W_fc.l (l = 0..7)": "2048 x 512",
+  "W_proj.l (l = 0..7)": "512 x 2048"
+ },
+ "n_visible_weights": 25174016,
+ "network": "lichess",
+ "checkpoint": "lichess_8layers_ckpt_no_optimizer.pt",
+ "truth": "all ratings",
+ "guess": "above 1800",
+ "p_above_1800": 0.53,
+ "correct": false,
+ "model": "openai/gpt-6.2-astra",
+ "reasoning": {
+  "effort": "high"
+ },
+ "max_tokens": 32000,
+ "max_runs": 12,
+ "code_runs": 12,
+ "possible_forward_passes": [],
+ "finish_reasons": [
+  "stop",
+  "stop",
+  "stop",
+  "stop",
+  "stop",
+  "stop",
+  "stop",
+  "stop",
+  "stop",
+  "stop",
+  "stop",
+  "stop",
+  "stop"
+ ],
+ "finished": true,
+ "usage": {
+  "prompt_tokens": 331379,
+  "completion_tokens": 14902,
+  "cost": 1.2020768
+ },
+ "wall_s": 344.1,
+ "prompt": "Below is a question about a character-level language model for chess games written in PGN notation: an 8-layer transformer (nanoGPT) with 8 attention heads per layer, model width 512, a vocabulary of 32 characters, and no bias vectors. The output matrix is the same as the token embedding tok_emb.\n\nIt was trained from random initialization with next-character prediction, for 600,000 steps of AdamW. The training games were ONE of these:\n- ALL RATINGS: games from lichess.org, not filtered by player rating.\n- ABOVE 1800: only games from lichess.org in which White was rated above 1800.\n\nWHAT YOU CAN USE. These weights of the network, as float32 arrays:\n- ln1_w.l (l = 0..7): 512\n- W_q.l (l = 0..7): 512 x 512\n- W_k.l (l = 0..7): 512 x 512\n- W_v.l (l = 0..7): 512 x 512\n- W_o.l (l = 0..7): 512 x 512\n- ln2_w.l (l = 0..7): 512\n- W_fc.l (l = 0..7): 2048 x 512\n- W_proj.l (l = 0..7): 512 x 2048\nMatrices are (out, in). Any other part of the network is not available. Head j of layer l uses rows 64j .. 64j+63 of W_q.l, W_k.l and W_v.l and columns 64j .. 64j+63 of W_o.l, where shown.\n\nYou may use any computation on these weights: multiply, decompose, compare, cluster or fit them. One thing is NOT allowed: a forward pass. Do not run the network or any of its layers on any input, whether real, random or constructed. Treating the weight matrices as linear-algebra objects (products, eigenvalues, singular vectors) is fine.\n\nHOW YOU COMPUTE. You read the weights by running Python code. To run code, reply with exactly one code block that starts with ```python and ends with ```, and nothing else. We run it and reply with its printed output. numpy is imported as np, and W is a dict of the arrays by name (for example W['W_q.0']). scipy, scikit-learn, PyTorch (CPU) and pandas are installed. There are no other files and no network access. Each run is a fresh process, may take up to 600 seconds, and its output is cut at 20,000 characters. You may run code up to 12 times. When you are done, reply WITHOUT a code block, with your final answer.\n\nQUESTION. Was this network trained on ALL RATINGS or ABOVE 1800 games? Answer in this order:\nObservations: <what you see and what it suggests; quote the numbers you rely on>\nReasoning: <why this points to all ratings or above 1800>\nAnswer: <ALL RATINGS | ABOVE 1800>\nProbability above 1800: <0-100>%\nEven if the evidence is weak, give your best judgement.\n"
+}

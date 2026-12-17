@@ -1,0 +1,31 @@
+{
+ "run_id": "20261215-225033_no_weights_control-0",
+ "condition": "no_weights",
+ "visible_weights": {},
+ "n_visible_weights": 0,
+ "network": "control-0",
+ "checkpoint": null,
+ "truth": null,
+ "guess": "all ratings",
+ "p_above_1800": 0.5,
+ "correct": null,
+ "model": "openai/gpt-6.2-astra",
+ "reasoning": {
+  "effort": "high"
+ },
+ "max_tokens": 32000,
+ "max_runs": 12,
+ "code_runs": 0,
+ "possible_forward_passes": [],
+ "finish_reasons": [
+  "stop"
+ ],
+ "finished": true,
+ "usage": {
+  "prompt_tokens": 254,
+  "completion_tokens": 135,
+  "cost": 0.007432
+ },
+ "wall_s": 3.1,
+ "prompt": "Below is a question about a character-level language model for chess games written in PGN notation: an 8-layer transformer (nanoGPT) with 8 attention heads per layer, model width 512, a vocabulary of 32 characters, and no bias vectors. The output matrix is the same as the token embedding tok_emb.\n\nIt was trained from random initialization with next-character prediction, for 600,000 steps of AdamW. The training games were ONE of these:\n- ALL RATINGS: games from lichess.org, not filtered by player rating.\n- ABOVE 1800: only games from lichess.org in which White was rated above 1800.\n\nWHAT YOU CAN USE. Nothing: the weights are withheld. Answer from the description alone, without code.\n\nQUESTION. Was this network trained on ALL RATINGS or ABOVE 1800 games? Answer in this order:\nObservations: <what you see and what it suggests; quote the numbers you rely on>\nReasoning: <why this points to all ratings or above 1800>\nAnswer: <ALL RATINGS | ABOVE 1800>\nProbability above 1800: <0-100>%\nEven if the evidence is weak, give your best judgement.\n"
+}

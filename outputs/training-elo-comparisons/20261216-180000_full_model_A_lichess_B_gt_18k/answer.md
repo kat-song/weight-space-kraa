@@ -1,0 +1,7 @@
+Observations: The same pattern appears later in B’s positional embeddings. I centered successive 16-row windows and measured the fraction of squared norm explained by the first principal component. Scanning from position 200, that fraction first exceeded 25% at **341 in A** and **373 in B**. A second measure showed the same shift: the dominant oscillation in the position rows settled to a period of 20 characters or less at **660 in A** versus **738 in B**. In the token embeddings, the norm of `O` relative to the mean norm of `B,K,N,Q,R` was **1.239 in A** versus **1.157 in B**; the `#`-to-`+` norm ratio went the other way, **1.179 in A** versus **1.230 in B**.
+
+Reasoning: The positional shift is my main clue. It suggests a longer characteristic game length in B’s training text, as I would expect if fewer games ended after early blunders. The token comparison is a weaker cross-check: rare characters such as `#` generally have larger rows here, so B’s ratios are consistent with relatively more castling and fewer checks played all the way to mate. Both point toward the higher-rated pool, though neither the positional transitions nor the row norms are direct corpus counts.
+
+Answer: B
+
+Probability that it is A: 6%

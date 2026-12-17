@@ -1,0 +1,6 @@
+Observations: tok_emb is 32 x 512 float32 and looks like an iid Gaussian draw: global mean 0.000116, std 0.019922, min -0.080463, max 0.078911. Row norms are nearly constant: mean 0.450610 vs 0.02*sqrt(512)=0.450793, CV 0.029 vs expected ~0.031, with no outlier rows. Off-diagonal cosine similarities among the 32 rows have mean -0.00155, std 0.04495 vs expected ~1/sqrt(512)=0.0442, abs max 0.139, consistent with chance among 496 pairs. Pairwise distances cluster around sqrt(2): mean 1.41496, CV 0.0225; nearest-neighbor distances are all about 1.317-1.373, with no close or clustered token pairs. Singular values run 0.346 to 0.552, close to the random-matrix band [0.338, 0.563], ratio 1.59, effective rank 31.47 ≈ 32, top1/sum 0.0386; there is no low-rank or clustered spectrum. Column stds also match sampling noise: mean 0.019467, std 0.002483 vs expected ~0.0025.
+
+Reasoning: Every available statistic of tok_emb matches random initialization around Normal(0, 0.02) and shows no learned vocabulary structure that 600,000 steps of chess next-character training should produce, such as clustering of pieces/digits/symbols, nonuniform norms, or a structured tied output spectrum. The only caveat is that we cannot logically exclude an unusually weak/lucky training run, but the best judgement is random.
+
+Answer: RANDOM
+Probability trained: 3%

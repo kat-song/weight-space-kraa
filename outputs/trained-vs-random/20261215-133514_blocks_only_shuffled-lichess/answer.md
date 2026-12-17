@@ -1,0 +1,6 @@
+Observations: In all eight layers, the RMS cosine between an MLP neuron’s input row in `W_fc` and its corresponding output column in `W_proj` was 0.0433–0.0450, close to the independent-direction benchmark of \(1/\sqrt{512}=0.0442\). The Spearman correlation between the norms of those paired vectors was also near zero in every layer (−0.042 to 0.022). Even the relatively concentrated `W_o.1` spectrum looked much like a shuffled control: its top five singular values accounted for 5.753% of squared Frobenius norm, versus 5.581% on average after shuffling its entries.
+
+Reasoning: The layer scales vary substantially, but the RANDOM alternative allows trained-looking weight sizes. The more diagnostic question is whether the *arrangement* of the weights shows learning. Across layers, corresponding MLP vectors show no systematic alignment or norm coupling, and shuffling largely preserves the observed spectral concentration. Together these favor random placement over learned coordination.
+
+Answer: RANDOM  
+Probability trained: 0.1%

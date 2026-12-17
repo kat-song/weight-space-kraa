@@ -1,0 +1,6 @@
+Observations: The positional embeddings have a sharp transition **26 characters later in A**. In A, the distance between rows 390 and 391 is **0.316**, versus a local median of **0.174**. In B, the corresponding jump is between rows 364 and 365: **0.311**, versus **0.149** locally. The token embeddings also differ: the `#`-to-`+` norm ratio is **1.230 in A vs. 1.179 in B**, while the norm of castling `O` relative to the mean norm of `B,N,R,Q,K` is **1.157 in A vs. 1.239 in B**.
+
+Reasoning: The positional transition is my main clue. If it reflects how games of different lengths fill the context, A has the longer characteristic game length. That fits the above-1800 pool, where I would expect fewer games lost to early blunders. The token evidence points the same way: treating larger relative norms as a rough rarity cue, A looks more like a corpus with fewer mates relative to checks and more regular castling. Neither a positional jump nor an embedding norm directly measures a corpus frequency, so the identification is not certain.
+
+Answer: A  
+Probability that it is A: 92%
