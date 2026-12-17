@@ -20,7 +20,7 @@ Updated December 17, 2026. All results are **pilots with one conversation per ce
 | [training_elo_comparisons](training_elo_comparisons.ipynb) | Which of two networks saw games above 1800? | Full model only (Astra) | 2/2, 93% average confidence |
 | [human_vs_engine](human_vs_engine.ipynb) | Which of two networks learned from engine games? | Not run | Local measurements only |
 
-**Outputs:** all saved in `weight-space-kraa/outputs/`
+**Outputs:** all saved in `weight-space-kraa/chess/outputs/`
 
 **Models:** all from https://huggingface.co/adamkarvonen/chess_llms/tree/main 
 
@@ -120,4 +120,4 @@ No LLM runs yet. Simple measurements barely separate the networks. The largest g
 2. `intact_vs_broken`: the broken networks and the control.
 3. `human_vs_engine`: everything.
 
-Transcripts and scores are in `../outputs/<notebook-name>/`, with hyphens instead of underscores.
+Transcripts and scores are in `outputs/<notebook-name>/`, with hyphens instead of underscores.
