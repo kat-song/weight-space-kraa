@@ -34,22 +34,6 @@ weight-space-kraa/
         └── work/         # its files and edited weights (not in git)
 ```
 
-In weight_space/
-
-| File Name         | Role of File                                         |
-| ----------------- | ---------------------------------------------------- |
-| `weights.py`      | Downloads and loads Gemma                            |
-| `forward_pass.py` | Runs Gemma and records its internal activity         |
-| `patches.py`      | Checks, saves and applies edits                      |
-| `prompts.py`      | All prompts, including Astra's instructions          |
-| `baselines.py`    | Makes the scripted, random and fine-tuned versions   |
-| `evaluation.py`   | Automatic scores                                     |
-| `judge.py`        | AI Judge                                             |
-| `compare.py`      | Runs the final test and prints the results table     |
-| `agent_loop.py`   | Runs the conversation where Astra makes its edit     |
-| `sandbox.py`      | Safely runs the code Astra writes                    |
-| `llm_client.py`   | Talks to OpenRouter and enforces the $5 cap          |
-
 ## Set up
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/) if it is
