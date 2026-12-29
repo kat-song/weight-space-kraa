@@ -5,24 +5,33 @@ This project was partly inspired by this [paper ↗](https://rikiyat.github.io/b
 
 ## Structure 
 ```text
-weight-space-experiments/
-├── scratch.ipynb
+weight-space-kraa/
+├── rahul_emotions_notebook.ipynb   # separate: the blog's Experiment 1
 ├── weight_space/
-│   ├── __init__.py
-│   ├── weights.py
-│   ├── patches.py
-│   ├── prompts.py
-│   ├── llm_client.py
-│   └── evaluation.py
-├── data/
+│   ├── prompts.py        # all prompts, including Astra's instructions
+│   ├── weights.py        # downloads and loads Gemma
+│   ├── patches.py        # checks, saves and applies weight edits
+│   ├── forward_pass.py   # runs Gemma and records its activity
+│   ├── evaluation.py     # automatic scores
+│   ├── judge.py          # AI judge for sadness and coherence
+│   ├── baselines.py      # scripted, random and fine-tuned versions
+│   ├── llm_client.py     # calls OpenRouter, with a spending cap
+│   ├── sandbox.py        # safely runs the code Astra writes
+│   ├── agent_loop.py     # the conversation where Astra edits the weights
+│   └── compare.py        # final test of all versions
+├── tests/
+│   └── test_pipeline.py
+├── data/models/          # Gemma itself (not in git)
 └── outputs/
-    └── <run-id>/
+    ├── baselines/        # scripted edits tried, and the winner
+    ├── comparison/       # replies, ratings and results table
+    └── <run-id>/         # one frontier-model run
         ├── prompt.txt
+        ├── turns.jsonl   # the full conversation, with costs
         ├── response.txt
-        ├── patch.json
-        ├── candidate_weights.npz
-        ├── evaluation.json
-        └── run.json
+        ├── patch.json    # which weights changed, and by how much
+        ├── run.json
+        └── work/         # its files and edited weights (not in git)
 ```
 
 In weight_space/
