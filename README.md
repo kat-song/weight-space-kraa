@@ -1,5 +1,5 @@
 # Background
-This project was partly inspired by this [paper](https://rikiyat.github.io/blog/weight-space-programming) with [code](https://github.com/RikiyaT/lm_understand-logs/tree/main).
+This project was partly inspired by this [paper ↗](https://rikiyat.github.io/blog/weight-space-programming){:target="_blank" rel="noopener"} with [code ↗](https://github.com/RikiyaT/lm_understand-logs/tree/main){:target="_blank" rel="noopener"}.
 
 # Weight-space experiments
 
@@ -24,6 +24,22 @@ weight-space-experiments/
         ├── evaluation.json
         └── run.json
 ```
+
+In weight_space/
+
+| File Name         | Role of File                                         |
+| ----------------- | ---------------------------------------------------- |
+| `weights.py`      | Downloads and loads Gemma                            |
+| `forward_pass.py` | Runs Gemma and records its internal activity         |
+| `patches.py`      | Checks, saves and applies edits                      |
+| `prompts.py`      | All prompts, including Astra's instructions          |
+| `baselines.py`    | Makes the scripted, random and fine-tuned versions   |
+| `evaluation.py`   | Automatic scores                                     |
+| `judge.py`        | AI Judge                                             |
+| `compare.py`      | Runs the final test and prints the results table     |
+| `agent_loop.py`   | Runs the conversation where Astra makes its edit     |
+| `sandbox.py`      | Safely runs the code Astra writes                    |
+| `llm_client.py`   | Talks to OpenRouter and enforces the $5 cap          |
 
 ## Set up
 
